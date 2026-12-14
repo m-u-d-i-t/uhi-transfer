@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+timm>=1.0
+huggingface_hub
+rasterio        # only for notebook 03
